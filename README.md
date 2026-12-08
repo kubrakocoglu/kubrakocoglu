@@ -40,15 +40,16 @@ I containerize applications with **Docker** and ship them through **GitHub Actio
 
 ## 🛠️ Teknolojiler · Tech Stack
 
-<a href="#"><img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,kafka,docker,githubactions,git,js&perline=12" alt="Tech stack"/></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,kafka,sqlite,docker,githubactions,git,js,bootstrap,visualstudio,postman&perline=13" alt="Tech stack"/></a>
 
 | Katman · Layer | Teknolojiler · Technologies |
 |---|---|
-| **Backend** | C#, .NET, ASP.NET Core, EF Core, SignalR |
-| **Data & Messaging** | PostgreSQL, SQL Server, Redis, Apache Kafka |
-| **DevOps** | Docker, GitHub Actions, Git |
-| **Frontend** | JavaScript, ASP.NET MVC / Razor |
-| **Architecture** | Clean Architecture, Event-Driven, RESTful APIs, Real-time (SignalR / SSE), CI/CD |
+| **Backend** | C#, .NET, ASP.NET Core, EF Core, SignalR, Iyzico payment integration |
+| **Data & Messaging** | PostgreSQL (PostGIS), SQL Server, SQLite, Redis, Apache Kafka |
+| **DevOps & Tools** | Docker, GitHub Actions, Git, Visual Studio, Postman |
+| **Frontend** | JavaScript, ASP.NET MVC / Razor, Bootstrap |
+| **AI Integration** | LLM APIs (Claude API, Ollama) |
+| **Architecture** | Clean Architecture, CQRS (MediatR), Event-Driven, RESTful APIs, Real-time (SignalR / SSE), CI/CD |
 
 ---
 
