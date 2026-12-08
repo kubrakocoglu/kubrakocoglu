@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1F6FEB&height=170&section=header&text=Kübra%20Koçoğlu&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=.NET%20Backend%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1F6FEB&height=170&section=header&text=K%C3%BCbra%20Ko%C3%A7o%C4%9Flu&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=.NET%20Backend%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=512BD4&center=true&vCenter=true&width=600&lines=ASP.NET+Core+%7C+Web+API+%7C+EF+Core;Clean+Architecture+%26+Layered+Design;JWT%2C+SignalR%2C+SSE%2C+Background+Services;Turning+business+rules+into+clean+APIs" alt="Typing SVG" /></a>
 
@@ -96,8 +96,9 @@ and admin dashboards.
 ## 📊 GitHub İstatistikleri · GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kubrakocoglu&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kubrakocoglu&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kubrakocoglu&theme=tokyonight" alt="Profile details"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kubrakocoglu&theme=tokyonight" alt="GitHub stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kubrakocoglu&theme=tokyonight" alt="Languages"/>
   <br/>
   <img src="https://streak-stats.demolab.com?user=kubrakocoglu&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
 </div>
