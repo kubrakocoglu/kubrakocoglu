@@ -40,44 +40,15 @@ I containerize applications with **Docker** and ship them through **GitHub Actio
 
 ## 🛠️ Teknolojiler · Tech Stack
 
-**Backend**
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/EF%20Core-68217A?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/SignalR-0078D4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-</p>
+<a href="#"><img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,kafka,docker,githubactions,git,js&perline=12" alt="Tech stack"/></a>
 
-**Veri & Mesajlaşma · Data & Messaging**
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/></a>
-</p>
-
-**DevOps & Araçlar · DevOps & Tools**
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/></a>
-</p>
-
-**Frontend**
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/ASP.NET%20MVC%20%2F%20Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-</p>
-
-**Mimari & Yaklaşımlar · Architecture & Practices**
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/Clean%20Architecture-1F2937?style=for-the-badge"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Event--Driven-1F2937?style=for-the-badge"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/RESTful%20APIs-1F2937?style=for-the-badge"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Real--time%20(SignalR%20%2F%20SSE)-1F2937?style=for-the-badge"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/CI%2FCD-1F2937?style=for-the-badge"/></a>
-</p>
+| Katman · Layer | Teknolojiler · Technologies |
+|---|---|
+| **Backend** | C#, .NET, ASP.NET Core, EF Core, SignalR |
+| **Data & Messaging** | PostgreSQL, SQL Server, Redis, Apache Kafka |
+| **DevOps** | Docker, GitHub Actions, Git |
+| **Frontend** | JavaScript, ASP.NET MVC / Razor |
+| **Architecture** | Clean Architecture, Event-Driven, RESTful APIs, Real-time (SignalR / SSE), CI/CD |
 
 ---
 
