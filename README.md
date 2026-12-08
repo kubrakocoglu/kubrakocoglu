@@ -1,13 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1F6FEB&height=170&section=header&text=Kubra%20Kocoglu&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=.NET%20Backend%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<a href="#"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1F6FEB&height=160&section=header&text=Kubra%20Kocoglu&fontSize=44&fontColor=ffffff&fontAlignY=40" width="100%" alt="Kubra Kocoglu"/></a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=512BD4&center=true&vCenter=true&width=600&lines=ASP.NET+Core+%7C+Web+API+%7C+EF+Core;Clean+Architecture+%26+Layered+Design;JWT%2C+SignalR%2C+SSE%2C+Background+Services;Turning+business+rules+into+clean+APIs" alt="Typing SVG" /></a>
+<a href="#"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=7C5CFF&center=true&vCenter=true&width=640&lines=.NET+Backend+Engineer;ASP.NET+Core+%C2%B7+Clean+Architecture;PostgreSQL+%C2%B7+Redis+%C2%B7+Apache+Kafka;Docker+%C2%B7+CI%2FCD+with+GitHub+Actions" alt=".NET Backend Engineer"/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/kubranurkocoglu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/kubrakocoglu?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-  <img src="https://komarev.com/ghpvc/?username=kubrakocoglu&style=for-the-badge&color=512BD4&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 <sub>🇹🇷 <a href="#-türkçe">Türkçe</a> · 🇬🇧 <a href="#-english">English</a></sub>
@@ -18,25 +16,25 @@
 
 ## 🇹🇷 Türkçe
 
-Merhaba, ben **Kübra** 👋 — **.NET backend** ağırlıklı çalışan bir **full stack geliştiriciyim**.
-ASP.NET Core ile katmanlı / Clean Architecture yapıda REST API'ler, gerçek zamanlı sistemler (SignalR, SSE) ve
-yönetim panelleri geliştiriyorum.
+Merhaba, ben **Kübra** 👋 — **.NET** ekosisteminde backend ağırlıklı çalışan bir yazılım geliştiriciyim.
+ASP.NET Core ile Clean Architecture prensiplerine uygun, ölçeklenebilir ve bakımı kolay servisler tasarlıyorum;
+veri katmanında **PostgreSQL / SQL Server**, önbellekte **Redis**, olay tabanlı iletişimde **Apache Kafka** kullanıyorum.
+Uygulamaları **Docker** ile paketleyip **GitHub Actions** ile CI/CD süreçlerine bağlıyorum.
 
-- 🔭 Şu an kurumsal bir **cihaz izleme & arıza takip** servisi üzerinde çalışıyorum (.NET 10, Clean Architecture)
-- 🌱 Odak alanlarım: **ASP.NET Core Web API, EF Core, kimlik doğrulama (JWT / LDAP), yapay zekâ entegrasyonları**
-- 💼 **Backend / Full Stack .NET** pozisyonlarındaki fırsatlara açığım
-- 📫 Bana ulaşmak için: [LinkedIn](https://www.linkedin.com/in/kubranurkocoglu/)
+- 🔭 Şu an kurumsal bir **cihaz izleme & arıza takip** platformu geliştiriyorum (.NET 10, Clean Architecture, gerçek zamanlı bildirimler)
+- 🧩 İlgi alanlarım: **dağıtık sistemler, event-driven mimari, performans ve önbellekleme stratejileri**
+- 💼 **Backend / Full Stack .NET** pozisyonlarına açığım
 
 ## 🇬🇧 English
 
-Hi, I'm **Kübra** 👋 — a **full stack developer** with a strong focus on **.NET backend**.
-I build REST APIs with ASP.NET Core using layered / Clean Architecture, real-time systems (SignalR, SSE)
-and admin dashboards.
+Hi, I'm **Kübra** 👋 — a backend-focused software developer in the **.NET** ecosystem.
+I design scalable, maintainable services with ASP.NET Core following Clean Architecture principles,
+using **PostgreSQL / SQL Server** for persistence, **Redis** for caching and **Apache Kafka** for event-driven communication.
+I containerize applications with **Docker** and ship them through **GitHub Actions** CI/CD pipelines.
 
-- 🔭 Currently working on an enterprise **device monitoring & fault tracking** service (.NET 10, Clean Architecture)
-- 🌱 Focus areas: **ASP.NET Core Web API, EF Core, authentication (JWT / LDAP), AI integrations**
+- 🔭 Currently building an enterprise **device monitoring & fault tracking** platform (.NET 10, Clean Architecture, real-time notifications)
+- 🧩 Interested in **distributed systems, event-driven architecture, performance and caching strategies**
 - 💼 Open to **Backend / Full Stack .NET** roles
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kubranurkocoglu/)
 
 ---
 
@@ -44,37 +42,41 @@ and admin dashboards.
 
 **Backend**
 <p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/EF%20Core-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SignalR-0078D4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
-  <img src="https://img.shields.io/badge/AutoMapper-BE161D?style=flat-square"/>
-  <img src="https://img.shields.io/badge/FluentValidation-2C3E50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+  <a href="#"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/EF%20Core-68217A?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/SignalR-0078D4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
+</p>
+
+**Veri & Mesajlaşma · Data & Messaging**
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/></a>
+</p>
+
+**DevOps & Araçlar · DevOps & Tools**
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/></a>
 </p>
 
 **Frontend**
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Razor%20%2F%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WinForms-0078D6?style=flat-square&logo=windows&logoColor=white"/>
+  <a href="#"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/ASP.NET%20MVC%20%2F%20Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
 </p>
 
-**Veritabanı & Araçlar · Database & Tools**
+**Mimari & Yaklaşımlar · Architecture & Practices**
 <p>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama%20%2F%20LLM%20API-000000?style=flat-square"/>
+  <a href="#"><img src="https://img.shields.io/badge/Clean%20Architecture-1F2937?style=for-the-badge"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Event--Driven-1F2937?style=for-the-badge"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/RESTful%20APIs-1F2937?style=for-the-badge"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Real--time%20(SignalR%20%2F%20SSE)-1F2937?style=for-the-badge"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/CI%2FCD-1F2937?style=for-the-badge"/></a>
 </p>
 
 ---
@@ -83,25 +85,34 @@ and admin dashboards.
 
 | Proje · Project | Açıklama · Description | Teknolojiler · Stack |
 |---|---|---|
-| ☕ **CafeManagement** <br/><img src="https://img.shields.io/badge/-private-lightgrey?style=flat-square&logo=lock"/> | **TR:** QR menüden ödemeye uçtan uca kafe yönetimi: sepet, Iyzico ödeme, SignalR ile canlı mutfak ekranı, admin paneli, yapay zekâ ile ürün önerisi ve yardım asistanı. <br/>**EN:** End-to-end café management: cart, Iyzico payments, live kitchen display via SignalR, admin dashboard, AI product recommendations & help assistant. | .NET 8 · ASP.NET Core MVC · EF Core · SQL Server · JWT + Refresh Token · SignalR · Iyzico · LLM |
-| 📡 **Device Monitoring Service** <br/><img src="https://img.shields.io/badge/-private-lightgrey?style=flat-square&logo=lock"/> | **TR:** Kamera kayıt cihazlarının sağlık durumunu arka planda izleyen, arıza kayıtlarını yöneten ve anlık bildirimleri SSE ile ileten kurumsal REST API. <br/>**EN:** Enterprise REST API that monitors recording devices with a background health service, manages fault records and pushes live updates over SSE. | .NET 10 · Clean Architecture · EF Core · Unit of Work · LDAP + JWT · FluentValidation · Swagger |
-| 🍽️ [**ApiProje**](https://github.com/kubrakocoglu/ApiProje) | **TR:** Restoran sitesi için Web API + ayrı MVC arayüz; DTO, AutoMapper, FluentValidation. <br/>**EN:** Restaurant website with a separate Web API and MVC UI; DTOs, AutoMapper, FluentValidation. | ASP.NET Core Web API · MVC · EF Core · SQL Server · Swagger |
-| 🛗 [**ElevatorTest**](https://github.com/kubrakocoglu/ElevatorTest) | **TR:** Çağrı analizi ve görev kuyruğu ile asansör simülasyonu. <br/>**EN:** Elevator simulation with request analysis and a task queue. | .NET 9 · WinForms · EF Core · SQLite |
-| 🏥 [**hastane-otomasyonu**](https://github.com/kubrakocoglu/hastane-otomasyonu) | **TR:** Hasta, doktor ve sekreter panelli randevu sistemi. <br/>**EN:** Appointment system with patient, doctor and secretary panels. | C# · WinForms |
-| 🛒 [**2024_IBP_Project**](https://github.com/kubrakocoglu/2024_IBP_Project) | **TR:** Rol tabanlı yetkilendirmeli ürün & mesaj yönetimi. <br/>**EN:** Product & messaging app with role-based access. | PHP · Laravel · Blade |
-| 🧰 [**Apps**](https://github.com/kubrakocoglu/Apps) | **TR:** Hava durumu (REST API), e-posta, XML ve kafe hesap modüllü masaüstü uygulama. <br/>**EN:** Desktop toolkit: weather (REST API), e-mail, XML and café billing modules. | .NET 8 · WinForms · RestSharp |
+| 📡 **Device Monitoring Platform** <br/><a href="#"><img src="https://img.shields.io/badge/-private-lightgrey?style=flat-square&logo=lock"/></a> | **TR:** Kayıt cihazlarının sağlık durumunu arka plan servisiyle sürekli izleyen, arıza yaşam döngüsünü yöneten ve değişiklikleri SSE ile anlık ileten kurumsal platform. <br/>**EN:** Enterprise platform that continuously monitors recording devices via background workers, manages the fault lifecycle and streams changes in real time over SSE. | .NET 10 · Clean Architecture · EF Core · Unit of Work · Background Services · SSE · LDAP |
+| ☕ **CafeManagement** <br/><a href="#"><img src="https://img.shields.io/badge/-private-lightgrey?style=flat-square&logo=lock"/></a> | **TR:** Siparişten ödemeye uçtan uca kafe platformu: Iyzico ödeme entegrasyonu, SignalR ile canlı mutfak ekranı, audit log, LLM tabanlı ürün öneri motoru. <br/>**EN:** End-to-end café platform: Iyzico payment integration, live kitchen display via SignalR, audit logging and an LLM-based recommendation engine. | .NET 8 · ASP.NET Core MVC · EF Core · SQL Server · SignalR · Iyzico · LLM |
+| 🍽️ [**ApiProje**](https://github.com/kubrakocoglu/ApiProje) | **TR:** Web API ve MVC istemcisi ayrık, DTO + AutoMapper + FluentValidation ile katmanlanmış restoran platformu. <br/>**EN:** Restaurant platform with a decoupled Web API and MVC client, layered with DTOs, AutoMapper and FluentValidation. | ASP.NET Core Web API · MVC · EF Core · SQL Server |
+
+<details>
+<summary><b>Diğer projeler · Other projects</b></summary>
+<br/>
+
+| Proje · Project | Açıklama · Description | Teknolojiler · Stack |
+|---|---|---|
+| 🛗 [ElevatorTest](https://github.com/kubrakocoglu/ElevatorTest) | Çağrı analizi ve görev kuyruğu ile asansör simülasyonu · Elevator simulation with request analysis & task queue | .NET 9 · EF Core · SQLite |
+| 🏥 [hastane-otomasyonu](https://github.com/kubrakocoglu/hastane-otomasyonu) | Hasta / doktor / sekreter panelli randevu sistemi · Appointment system with role-based panels | C# · WinForms |
+| 🛒 [2024_IBP_Project](https://github.com/kubrakocoglu/2024_IBP_Project) | Rol tabanlı yetkilendirmeli web uygulaması · Web app with role-based access | PHP · Laravel |
+| 🧰 [Apps](https://github.com/kubrakocoglu/Apps) | REST API entegrasyonlu masaüstü araçları · Desktop tools with REST API integration | .NET 8 · RestSharp |
+
+</details>
 
 ---
 
 ## 📊 GitHub İstatistikleri · GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kubrakocoglu&theme=tokyonight" alt="GitHub stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kubrakocoglu&theme=tokyonight" alt="Languages"/>
+  <a href="#"><img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kubrakocoglu&theme=tokyonight" alt="GitHub stats"/></a>
+  <a href="#"><img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kubrakocoglu&theme=tokyonight" alt="Languages"/></a>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=kubrakocoglu&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
+  <a href="#"><img src="https://streak-stats.demolab.com?user=kubrakocoglu&hide_border=true&theme=tokyonight" alt="GitHub streak"/></a>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:512BD4&height=100&section=footer" width="100%"/>
+  <a href="#"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:512BD4&height=100&section=footer" width="100%" alt=""/></a>
 </div>
